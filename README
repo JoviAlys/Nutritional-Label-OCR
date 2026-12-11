@@ -1,0 +1,14 @@
+./data - Stores images used to train
+./test - Stores images used to test
+./src - Stores all source code.
+    ./nutrilabel - Stores the nutritional values that will be read. (schema.py)
+
+Goal - Create a software that takes a photo of a nutritional value table and converts it into usable information.
+To run : Run "./src/start.py".
+
+Architecture
+
+1. User inputs an image file, Pillow is used to store the image file.
+2. System preprocesses image using OCV Python.
+3. System runs through Tesseract to read the values and turns them into data.
+3. System stores the data into respective variables and outputs them to the user.

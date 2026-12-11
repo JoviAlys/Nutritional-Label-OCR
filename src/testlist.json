@@ -1,0 +1,9 @@
+{
+    "energy_kcal"       : "10",
+    "protein_g"         : "20",
+    "total_fat_g"       : "30",
+    "saturated_fat_g"   : "40",
+    "carbohydrate_g"    : "50",
+    "sugars_g"          : "60",
+    "sodium_mg"         : "70"
+}
